@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Globe Explorer</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+nav{
+background:#0f2747;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:16px;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:60vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=1600");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.section{
+padding:60px 8%;
+max-width:1200px;
+margin:auto;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+color:#0f2747;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+align-items:stretch;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+display:flex;
+flex-direction:column;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.card p{
+padding:0 15px 20px 15px;
+font-size:14px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+height:200px;
+object-fit:cover;
+}
+
+.contact{
+padding:60px 10%;
+background:#f4f6fb;
+text-align:center;
+}
+
+.contact h2{
+font-size:32px;
+margin-bottom:40px;
+color:#0f2747;
+}
+
+.contact-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+max-width:1000px;
+margin:auto;
+}
+
+.contact-info{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:left;
+}
+
+.contact-info h3{
+margin-bottom:20px;
+color:#0f2747;
+}
+
+.contact-info p{
+margin:10px 0;
+}
+
+.contact-form{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact-form button{
+background:#0f2747;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#0f2747;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#">Home</a>
+<a href="#countries">Countries</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Globe Explorer</h1>
+<p>Discover Beautiful Places Around The World</p>
+</section>
+
+<section class="section" id="countries">
+<h2>Featured Countries</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800">
+<h3>France</h3>
+<p>Explore the romantic city of Paris and the iconic Eiffel Tower.</p>
+</div>
+
+<div class="card">
+<a href="#india-places">
+<img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800">
+</a>
+<h3>India</h3>
+<p>Discover rich culture, heritage monuments and colorful traditions.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800">
+<h3>Japan</h3>
+<p>Experience modern cities, temples and beautiful cherry blossoms.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?w=800">
+<h3>Italy</h3>
+<p>Enjoy historic architecture, delicious food and famous landmarks.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="india-places">
+<h2>Beautiful Places in India</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800">
+<h3>Taj Mahal</h3>
+<p>One of the Seven Wonders of the World located in Agra.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598091383021-15ddea10925d?w=800">
+<h3>Kerala Backwaters</h3>
+<p>Famous for houseboats, greenery and peaceful water canals.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800">
+<h3>Jaipur</h3>
+<p>The Pink City known for forts, palaces and royal culture.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506466010722-395aa2bef877?w=800">
+<h3>Goa</h3>
+<p>India's most famous beach destination and nightlife hub.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="gallery">
+<h2>World Gallery</h2>
+
+<div class="grid gallery">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800">
+<img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800">
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800">
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+
+<div class="contact-container">
+
+<div class="contact-info">
+<h3>Get in Touch</h3>
+<p>📍 Location: New Delhi, India</p>
+<p>📞 Phone: +91 98765 43210</p>
+<p>✉ Email: globeexplorer@email.com</p>
+<p>🌐 Website: www.globeexplorer.com</p>
+</div>
+
+<div class="contact-form">
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Globe Explorer | Frontend Project</p>
+</footer>
+
+</body>
+</html>
